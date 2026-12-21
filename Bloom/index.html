@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e9efe6">
+<meta name="description" content="Bloom — a gentle space for your daily wellness journey.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="apple-touch-startup-image" href="icons/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="icons/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="icons/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="icons/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="icons/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="icons/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<title>Bloom — Your daily space</title>
+<script defer src="vendor/chart.umd.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="shell" class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="#dashboard" aria-label="Bloom dashboard"><span class="brand-mark">✿</span><span>bloom<span class="brand-dot">.</span><small>WELLNESS SPACE</small></span></a>
+    <nav id="nav" aria-label="Main navigation"></nav>
+    <div class="sidebar-bottom"><div class="quiet-note"><span>✦</span><p>Small steps are still steps.</p><small>Make time for yourself.</small></div><button id="install" class="nav-link" hidden>Install Bloom</button><button id="theme-switch" class="nav-link" aria-label="Toggle dark mode"></button><div class="profile"><span class="avatar">L</span><div><strong id="profile-name">Laman</strong><small>Your personal space</small></div></div></div>
+  </aside>
+  <main id="main" tabindex="-1">
+    <header class="topbar"><div><span class="eyebrow" id="page-kicker">YOUR WELLNESS SPACE</span><span id="mobile-brand" class="mobile-brand">✿ bloom.</span></div><div class="top-actions"><button id="today-btn" class="date-chip" aria-label="Return to today"></button><button class="icon-btn" id="settings-top" aria-label="Settings"></button></div></header>
+    <div id="view" class="view" aria-live="off"><div class="loader" role="status">✿<span>Growing your space…</span></div></div>
+  </main>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation"></nav>
+</div>
+<div id="toast" role="status" aria-live="polite" class="toast"></div>
+<div id="confetti" class="confetti" aria-hidden="true"></div>
+<dialog id="modal"><div id="modal-content"></div></dialog>
+<input id="import-file" type="file" accept="application/json,.json" hidden>
+<noscript>Bloom needs JavaScript enabled to save your wellness entries.</noscript>
+</body>
+</html>
